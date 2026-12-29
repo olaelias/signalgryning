@@ -6,7 +6,8 @@ Gemini was given the instruction to create a game suited to my preferences, base
 ## Play Online
 
 The player defends a network of nodes against incoming anomalies. Survive enemy waves, collect upgrades, and maintain the network's coherence.
- 
+
+
 🎮 **Play in your browser**
  
 [https://olaelias.github.io/signalgryning/](https://olaelias.github.io/signalgryning/)
