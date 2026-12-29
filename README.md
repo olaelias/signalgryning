@@ -1,6 +1,6 @@
 # Signalgryning
 
-A browser-based 2D arcade game created with Gemini as a small experiment in AI personalization, user context, and creative autonomy.
+A browser-based 2D arcade game, created with Gemini as a small experiment in AI personalization, user context, and creative autonomy.
 Gemini was given the instruction to create a game suited to my preferences, based on our previous chat history context. After this, iterative feedback was given to refine the game systems.
 
 ## Play Online
